@@ -276,33 +276,10 @@ POST /v1/complete
 Content-Type: application/json
 ```
 
-```json
-{
-  "prompt": "Write a Python function to reverse a string",
-  "temperature": 0.2
-}
-```
 
-The gateway processes the request and returns the generated response along with execution information.
+Example Prompt:"Write a Python function to reverse a string",
 
-Example response structure:
-
-```json
-{
-  "response": "Generated model response",
-  "model_used": "qwen2.5-coder:1.5b",
-  "task_type": "code",
-  "cached": false,
-  "latency_ms": 1200,
-  "prompt_tokens": 20,
-  "completion_tokens": 50,
-  "cost": 0.000035,
-  "fallbacks_tried": [],
-  "conversation_id": null
-}
-```
-
-*The response values above are illustrative.*
+<img width="1698" height="889" alt="Screenshot 2026-12-23 at 12 17 51 PM" src="https://github.com/user-attachments/assets/3f44be21-0f2c-4748-8157-2a1aa52f180f" />
 
 ## How Model Routing Works
 
