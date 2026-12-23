@@ -1,23 +1,22 @@
+
 # Python
 .venv/
-venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
 
 # Environment variables
 .env
 .env.*
 
-# Node
-node_modules/
-dist/
-build/
+# Frontend
+frontend/node_modules/
+frontend/dist/
 
-# Database
+# SQLite databases
 *.db
+*.db-shm
+*.db-wal
 
-# macOS
+# OS files
 .DS_Store
-
-# IDE
-.vscode/
